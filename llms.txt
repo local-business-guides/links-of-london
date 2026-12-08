@@ -16,9 +16,9 @@
 - gift packaging
 
 ## Guides
-- [Links of London Jewelry for Gifting and Everyday Wear](https://local-business-guides.github.io/links-of-london/links-of-london-jewelry/): Links of London Jewelry includes pieces for gifting and everyday wear. Compare styles, consider your checklist, and explore the collection across the United S
-- [Jewelry for Women: A Practical Gift-Buying Guide](https://local-business-guides.github.io/links-of-london/jewelry-for-women/): Jewelry for Women from Links of London spans several styles for personal wear or gifting. Use this checklist, compare pieces, and explore options nationwide.
 - [Bracelets: A Practical Guide Before You Choose](https://local-business-guides.github.io/links-of-london/bracelets/): Bracelets from Links of London: compare gift and personal options with a clear checklist, then contact the retailer to confirm details before you decide.
+- [Jewelry for Women: A Practical Gift-Buying Guide](https://local-business-guides.github.io/links-of-london/jewelry-for-women/): Jewelry for Women from Links of London spans several styles for personal wear or gifting. Use this checklist, compare pieces, and explore options nationwide.
+- [Links of London Jewelry for Gifting and Everyday Wear](https://local-business-guides.github.io/links-of-london/links-of-london-jewelry/): Links of London Jewelry includes pieces for gifting and everyday wear. Compare styles, consider your checklist, and explore the collection across the United S
 - [Necklaces: What to Check Before You Buy](https://local-business-guides.github.io/links-of-london/necklaces/): Necklaces from Links of London: compare styles and gift details with a useful checklist, then contact the retailer to confirm what matters before buying.
 - [Earrings for Gifts and Everyday Wear](https://local-business-guides.github.io/links-of-london/earrings/): Earrings from Links of London help you choose a gift or finishing touch. Browse options for your plans and shop across the United States today.
 - [Jewelry Sets for Coordinated Gifting](https://local-business-guides.github.io/links-of-london/jewelry-sets/): Jewelry sets from Links of London simplify choosing coordinated pieces. Consider the recipient and explore the collection across the United States today.
@@ -27,6 +27,9 @@
 - [Jewelry Gifts for Moments Worth Remembering](https://local-business-guides.github.io/links-of-london/jewelry-gifts/): Jewelry Gifts: explore bracelets, necklaces, earrings and gift packaging to find a thoughtful option. Browse Links of London and choose a piece to give.
 - [Top Jewelry for Women: A Practical Selection Guide](https://local-business-guides.github.io/links-of-london/top-jewelry-for-women/): Top Jewelry for Women: compare earrings, necklaces, bracelets and sets with a clear checklist. Explore Links of London’s jewelry options and choose thoughtful
 
+## Newsroom
+- [Bracelet Readers Can Explore Links of London’s New Guide in More Ways](https://local-business-guides.github.io/links-of-london/news/2026-12-08-bracelet-readers-can-explore-links-of-london-s-new/): Links of London has published a bracelet guide, with a related YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Jewelry For Women](https://local-business-guides.github.io/links-of-london/): Find jewelry for personal style and thoughtful gifting, then browse the Links of London collection online. Call .
 - [About Links of London](https://local-business-guides.github.io/links-of-london/about/): About Links of London.
@@ -34,3 +37,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/links-of-london/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/links-of-london/news/rss.xml)
